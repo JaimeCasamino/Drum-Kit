@@ -1,0 +1,98 @@
+/* General Styles */
+html {
+    font-size: 10px;
+    font-family: 'Arial', sans-serif;
+    background: #000; /* Fallback background color */
+    min-height: 100vh;
+}
+
+body {
+    margin: 0;
+    font-size: 2rem;
+    display: flex;
+    /* flex: 1; Remove this line */
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center; /* Add this line */
+    text-align: center;
+    color: #fff;
+    background: transparent; /* Make body transparent */
+}
+
+/* Drum Kit Container */
+.drum-kit-container {
+    position: relative;
+    width: 80%; /* Adjust as needed */
+    max-width: 800px; /* Maximum width */
+    margin: 0 auto; /* Center the container */
+    background-color: black; /* Add black background to the container */
+    padding: 20px; /* Add some padding to the container */
+    border-radius: 10px; /* Add some border radius to the container */
+}
+
+.drum-kit-image {
+    width: 100%; /* Image takes up the full container width */
+    display: block;
+    margin: 0; /* Reset margins */
+    padding: 0; /* Reset padding */
+}
+
+/* Drum Key Styles */
+.keys {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.key {
+    position: absolute;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    font-size: 1.4rem;
+    padding: 1rem;
+    transition: all 0.07s ease;
+    text-align: center;
+    color: #fff;
+    background: rgba(0, 0, 0, 0.6);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+}
+
+.playing {
+    transform: scale(1.1);
+    border-color: #ffc600;
+    box-shadow: 0 0 12px #ffc600;
+}
+
+kbd {
+    display: block;
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.sound {
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1rem;
+    color: #ffc600;
+}
+
+h1 {
+    font-size: 3rem;
+    margin-bottom: 30px;
+    color: #fff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* Accurate placements (relative to drum kit image) */
+.key[data-key="65"] { top: 22%; left: 22.5%; }  /* A = Crash (top left crash) */
+.key[data-key="83"] { top: 52%; left: 11.5%; }  /* S = Crash (bottom left crash */
+.key[data-key="68"] { top: 27%; left: 39.5%; }  /* D = Tom (top left tom) */
+.key[data-key="70"] { top: 56.5%; left: 33.8%; }  /* F = Snare (bottom left) */
+.key[data-key="71"] { top: 59%; left: 50%; }  /* G = Kick bass (middle) */
+.key[data-key="72"] { top: 59%; left: 68.5%; }  /* H = Tom (bottom right) */
+.key[data-key="74"] { top: 26%; left: 69.5%; }  /* J = Crash (top right crash) */
+
+/* Remove the unused .backround class */
